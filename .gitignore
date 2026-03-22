@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Large model files (optional - uncomment if models are too large)
+# outputs/models/*.keras
+# outputs/models/*.pkl
+# outputs/models/*.pth
+
+# Specific large files
+outputs/models/knn_model.pkl
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp files
+*.tmp
+*.temp
+*.log
+
+# Overleaf upload folder
+docs/overleaf_upload/
+docs/GTSRB_Overleaf.zip
